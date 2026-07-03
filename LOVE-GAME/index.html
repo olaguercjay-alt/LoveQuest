@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>❤️ Love Quest ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Background Music -->
+<audio id="bgm" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Loading Screen -->
+<div id="loading">
+
+    <h1>❤️ LOVE QUEST ❤️</h1>
+
+    <p>A little surprise awaits...</p>
+
+    <button onclick="startGame()">
+        START GAME
+    </button>
+
+</div>
+
+<!-- Main Game -->
+<div id="game">
+
+    <!-- Login -->
+    <div id="login" class="card">
+
+        <h2>Enter Your Name</h2>
+
+        <input
+            type="text"
+            id="playerName"
+            placeholder="Your Name">
+
+        <br>
+
+        <button onclick="checkName()">
+            Continue ❤️
+        </button>
+
+    </div>
+
+    <!-- Chapter -->
+    <div id="chapter" style="display:none;">
+
+        <h2>Chapter 1</h2>
+
+        <h1>The Letter 💌</h1>
+
+        <div id="letter">
+
+            <div id="envelope" onclick="openLetter()">
+                💌
+            </div>
+
+            <p>Tap the envelope</p>
+
+        </div>
+
+    </div>
+
+    <!-- Story -->
+    <div id="story" style="display:none;">
+
+        <img
+            src="images/carlos.png"
+            id="character"
+            alt="Carlos">
+
+        <div id="dialogueBox">
+
+            <h3>Carlos ❤️</h3>
+
+            <p id="dialogue"></p>
+
+            <button
+                id="nextBtn"
+                onclick="nextDialogue()">
+
+                NEXT ▶
+
+            </button>
+
+            <div
+                id="choices"
+                style="display:none;">
+
+                <button
+                    class="yes"
+                    onclick="yesAnswer()">
+
+                    ❤️ YES
+
+                </button>
+
+                <button
+                    class="no"
+                    onclick="noAnswer()">
+
+                    💔 NO
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

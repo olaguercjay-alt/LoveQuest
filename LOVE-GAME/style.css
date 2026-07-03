@@ -1,0 +1,333 @@
+/* ===========================
+   LOVE QUEST
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4);
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    overflow:hidden;
+
+}
+
+/* Loading */
+
+#loading{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#ff5f9e,#ffc4d6);
+
+    color:white;
+
+    z-index:1000;
+
+}
+
+#loading h1{
+
+    font-size:45px;
+
+    margin-bottom:15px;
+
+}
+
+#loading p{
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+}
+
+/* Main Game */
+
+#game{
+
+    width:100%;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+}
+
+/* Card */
+
+.card,
+#chapter,
+#story{
+
+    width:90%;
+
+    max-width:430px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+/* Input */
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:15px;
+
+    border-radius:12px;
+
+    border:1px solid #ccc;
+
+    font-size:16px;
+
+}
+
+/* Buttons */
+
+button{
+
+    margin-top:18px;
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ff4d88;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+button:hover{
+
+    background:#ff0066;
+
+    transform:scale(1.05);
+
+}
+
+.yes{
+
+    background:#ff4d88;
+
+}
+
+.no{
+
+    background:#888;
+
+}
+
+.no:hover{
+
+    background:#555;
+
+}
+
+/* Chapter */
+
+#chapter h1{
+
+    color:#ff4d88;
+
+}
+
+#chapter h2{
+
+    color:#555;
+
+}
+
+/* Envelope */
+
+#envelope{
+
+    font-size:90px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+#envelope:hover{
+
+    transform:scale(1.25) rotate(-10deg);
+
+}
+
+/* Character */
+
+#character{
+
+    width:220px;
+
+    border-radius:15px;
+
+    margin-bottom:15px;
+
+}
+
+/* Dialogue */
+
+#dialogueBox{
+
+    background:#fff3f8;
+
+    border-radius:15px;
+
+    padding:20px;
+
+}
+
+#dialogue{
+
+    font-size:18px;
+
+    line-height:1.6;
+
+    min-height:90px;
+
+    margin:20px 0;
+
+}
+
+/* Hearts */
+
+.heart{
+
+    position:fixed;
+
+    bottom:-40px;
+
+    font-size:25px;
+
+    animation:floatHeart 5s linear forwards;
+
+    pointer-events:none;
+
+}
+
+@keyframes floatHeart{
+
+    from{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+    to{
+
+        transform:translateY(-110vh);
+
+        opacity:0;
+
+    }
+
+}
+
+/* Fade */
+
+.fade{
+
+    animation:fade .6s;
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+#character{
+
+    width:180px;
+
+}
+
+#loading h1{
+
+    font-size:34px;
+
+}
+
+button{
+
+    width:100%;
+
+}
+
+}
